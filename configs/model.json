@@ -1,0 +1,20 @@
+{
+  "hidden_dim": 128,
+  "head_hidden_dim": 128,
+  "dropout": 0.1,
+  "relation_rounds": 1,
+  "relation_edge_gate": true,
+  "donor_relation_context": true,
+  "mask_query_relations": true,
+  "mode_aware_gate": true,
+  "rna_gine_layers": 3,
+  "molecule_gine_layers": 3,
+  "rna_prior_projection_dim": 256,
+  "rna_base_embedding_dim": 8,
+  "rna_context_embedding_dim": 8,
+  "gine_mlp_expansion": 1.0,
+  "rna_prior": "rinalmo",
+  "rna_cls": true,
+  "molecule_cls": true,
+  "warm_retrieval_strategy": "shared_endpoint_union"
+}

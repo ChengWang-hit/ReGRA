@@ -1,0 +1,83 @@
+{
+  "defaults": {
+    "epochs": 500,
+    "episode_batch_size": 64,
+    "episode_mode_ratios": {
+      "double": 1,
+      "ligand_cold": 1,
+      "rna_cold": 1,
+      "warm": 1
+    },
+    "updates_per_epoch": 4,
+    "gradient_clip_norm": 1.0,
+    "weight_decay": 0.01
+  },
+  "presets": {
+    "CV": {
+      "learning_rate": 0.001,
+      "learned_aux_weight": 0.05,
+      "episode_replace_if_insufficient": false,
+      "selected_retrieval_policies": {
+        "warm": {"max_k": 11},
+        "rna_cold": {"max_k": 4},
+        "ligand_cold": {"max_k": 20, "relative_threshold": 0.5},
+        "double": {"max_k": 7}
+      }
+    },
+    "BR": {
+      "learning_rate": 0.003,
+      "learned_aux_weight": 0.05,
+      "episode_replace_if_insufficient": false,
+      "selected_retrieval_policies": {
+        "warm": {"max_k": 10},
+        "rna_cold": {"max_k": 4},
+        "ligand_cold": {"use_base_prior": true},
+        "double": {"max_k": 12}
+      }
+    },
+    "BL": {
+      "learning_rate": 0.001,
+      "learned_aux_weight": 0.05,
+      "episode_replace_if_insufficient": false,
+      "selected_retrieval_policies": {
+        "warm": {"max_k": 20, "relative_threshold": 0.7},
+        "rna_cold": {"max_k": 5},
+        "ligand_cold": {"max_k": 6},
+        "double": {"max_k": 20, "min_score": 0.04}
+      }
+    },
+    "BB": {
+      "learning_rate": 0.002,
+      "learned_aux_weight": 0.4,
+      "episode_replace_if_insufficient": false,
+      "selected_retrieval_policies": {
+        "warm": {"max_k": 10},
+        "rna_cold": {"max_k": 10},
+        "ligand_cold": {"max_k": 10},
+        "double": {"max_k": 20, "relative_threshold": 0.5}
+      }
+    },
+    "RNA_subtypes": {
+      "learning_rate": 0.002,
+      "learned_aux_weight": 0.1,
+      "episode_replace_if_insufficient": true,
+      "selected_retrieval_policies": {
+        "warm": {"max_k": 1},
+        "rna_cold": {"max_k": 20, "relative_threshold": 0.9},
+        "ligand_cold": {"max_k": 1},
+        "double": {"max_k": 8}
+      }
+    },
+    "TAR": {
+      "learning_rate": 0.002,
+      "learned_aux_weight": 0.1,
+      "episode_replace_if_insufficient": false,
+      "selected_retrieval_policies": {
+        "warm": {"max_k": 10},
+        "rna_cold": {"max_k": 10},
+        "ligand_cold": {"max_k": 10},
+        "double": {"max_k": 11}
+      }
+    }
+  }
+}

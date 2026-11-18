@@ -1,0 +1,6 @@
+numpy==1.26.0
+einops==0.7.0
+ml-collections==0.1.1
+setuptools==69.5.1
+https://download.pytorch.org/whl/cu118/torch-2.1.0%2Bcu118-cp311-cp311-linux_x86_64.whl
+https://github.com/Dao-AILab/flash-attention/releases/download/v2.3.2/flash_attn-2.3.2%2Bcu118torch2.1cxx11abiFALSE-cp311-cp311-linux_x86_64.whl
