@@ -51,11 +51,11 @@ With a completed feature cache, `uv sync --locked` installs the dependencies for
 
 ## 2. Download the ReGRA checkpoints
 
-The two Cloudflare R2 archives contain 63 checkpoints for the four R-SIM protocols and TAR, and 180 checkpoints for the six RNA subtypes. Set the two variables to the public download URLs for your release.
+The two Cloudflare R2 archives contain 63 checkpoints for the four R-SIM protocols and TAR, and 180 checkpoints for the six RNA subtypes.
 
 ```bash
-BENCHMARKS_URL='<Cloudflare URL for ReGRA_benchmarks.tar.gz>'
-SUBTYPES_URL='<Cloudflare URL for ReGRA_subtypes.tar.gz>'
+BENCHMARKS_URL='https://pub-0d8fb81bf00a4e59adf9e707c672e5ef.r2.dev/ReGRA_benchmarks.tar.gz'
+SUBTYPES_URL='https://pub-0d8fb81bf00a4e59adf9e707c672e5ef.r2.dev/ReGRA_subtypes.tar.gz'
 
 uv run --locked python scripts/download_checkpoints.py --bundle benchmarks --url "$BENCHMARKS_URL"
 uv run --locked python scripts/download_checkpoints.py --bundle subtypes --url "$SUBTYPES_URL"

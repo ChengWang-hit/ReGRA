@@ -74,10 +74,20 @@ def cold_folds(records: pd.DataFrame, group: str, seed: int):
     else:
         rng = np.random.default_rng(seed)
         rna = group_assignments(records, records.rna_uid, seed)
-        ligand_seed = int(rng.integers(2**31))
-        ligand = group_assignments(records, records.ligand_uid, ligand_seed)
-        # When the endpoints point to different folds, assign the pair to one of them.
-        assignment = np.where(rng.integers(0, 2, len(records)) == 0, rna, ligand)
+        for _ in range(32):
+            ligand_seed = int(rng.integers(2**31))
+            ligand = group_assignments(records, records.ligand_uid, ligand_seed)
+            diagonal = rna == ligand
+            folds = [
+                (
+                    np.flatnonzero(diagonal & (rna != fold)),
+                    np.flatnonzero(diagonal & (rna == fold)),
+                )
+                for fold in range(5)
+            ]
+            if all(len(train) > 0 and len(test) > 0 for train, test in folds):
+                return iter(folds)
+        raise RuntimeError("Could not form five non-empty double cold-start folds")
     return (
         (np.flatnonzero(assignment != fold), np.flatnonzero(assignment == fold))
         for fold in range(5)
