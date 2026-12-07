@@ -1,0 +1,12 @@
+{
+  "Target_lig_1045": "CCn1c2ccc(cc2c2c1cccc2)N1CCNCC1",
+  "Target_lig_1228": "CCc1nc2ccccc2cc1C(=O)O",
+  "Target_lig_1231": "COc1ccc2c(c1)c(Nc1ccc(c(c1)CN1CCN(CC1)C)O)c1c(n2)cc(cc1)Cl",
+  "Target_lig_427": "c1c(cc2c(c1)[nH]c(n2)[C@H]1C[C@H](CCC1)N)[N+](=O)[O-]",
+  "Target_lig_458": "c1(c(cc2c(c1)nc(n2Cc1ccc(cc1[N+](=O)[O-])C(F)(F)F)C1CCNCC1)Cl)Cl",
+  "Target_lig_459": "c1(c(cc2c(c1)nc(n2Cc1ccc(cc1[N+](=O)[O-])[N+](=O)[O-])C1CCNCC1)Cl)Cl",
+  "Target_lig_480": "[C@H]12[C@@H](C[C@@H]3[N@@+](C1)(CCc1c3[nH]c3c1cccc3)C)[C@H]([C@H](CC2)O)C(=O)OC",
+  "Target_lig_504": "n1c(ncc(c1N)C[N+]1=CC=CC(=C1)CCO[P@@](=O)(O)P(=O)(O)O)C",
+  "Target_lig_548": "[C@H]1([C@@H]([C@H](O)[C@H]([C@H](C1)[N+]#N)O)OCc1ccc(cc1)c1ccc(cc1)CO[C@H]1[C@H](C[C@@H]([C@@H](O)[C@@H]1O)[N+]#N)[N+]#N)[N+]#N",
+  "Target_lig_968": "COc1ccc(cc1OCC1=NC2N(C1)C=CC=C2)NC(=O)CCCOc1ccc(cc1)c1[nH]c2c(n1)ccc(c2)c1ccc(cc1)N1CCN(CC1)C"
+}

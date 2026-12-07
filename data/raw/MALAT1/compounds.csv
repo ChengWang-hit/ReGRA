@@ -1,0 +1,4 @@
+compound_id,canonical_smiles,formula
+PINAD-1,COc1ccc(-c2cnc(N(Cc3cccc(OC)c3)C(=O)CCCc3cn(CCOCCOCCOCCOCCOCCn4ccnc4CN(C)C)nn3)n2C)cc1,C43H61N9O8
+PINAD-2,COc1cc(N(Cc2ccc(F)cc2)C(=O)CCCc2cn(CCOCCOCCOCCOCCOCCn3ccnc3CN(C)C)nn2)cc(OC)c1OC,C40H58FN7O9
+PINAD-1.2,COc1ccc(-c2cnc(NCc3cccc(OCc4cn(CCOCCOCCOCCOCCOCCn5ccnc5CN(C)C)nn4)c3)n2C)cc1,C39H55N9O7
